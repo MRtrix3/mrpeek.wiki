@@ -19,6 +19,7 @@
 
 ## Development:
 
+- libsixel C library (along with bindings for other languages): https://saitoha.github.io/libsixel/
 - header-only c++ library: https://github.com/ushitora-anqou/tinysixel
 - python: https://github.com/saitoha/PySixel, 
   - matplotlib plotting: https://github.com/kktk-KO/sixelplot
