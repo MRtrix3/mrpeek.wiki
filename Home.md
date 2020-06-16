@@ -17,6 +17,8 @@
 
 - https://gist.github.com/hackerb9/a96cea91e6122d09a6c97f5eb797d5fa
 - http://manpages.ubuntu.com/manpages/xenial/man1/img2sixel.1.html
+- https://github.com/TobiasKadelka/niiview (interactive)
+- https://pypi.org/project/niicat/
 
 ## Development:
 
