@@ -1,6 +1,7 @@
 ## About sixel encoding:
 
 - https://en.wihttps://en.wikipedia.org/wiki/Sixelkipedia.org/wiki/Sixel
+- https://www.youtube.com/watch?v=0SasrQ7pnbA
 
 #### Technical documentation
 
