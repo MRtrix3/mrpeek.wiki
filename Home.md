@@ -6,6 +6,7 @@
 
 - https://vt100.net/docs/vt3xx-gp/chapter14.html
 - http://rullf2.xs4all.nl/sg/doc.html
+- ftp://ftp.fu-berlin.de/unix/www/lynx/pub/shuford/terminal/all_about_sixels.txt
 
 #### Example images
 
