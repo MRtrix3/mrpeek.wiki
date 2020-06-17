@@ -35,3 +35,8 @@
 
 - RGB vs HLS Sixel format? 
 - Colour range?
+
+
+## interactive controls
+
+- http://www.termsys.demon.co.uk/vtansi.htm
