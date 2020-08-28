@@ -1,6 +1,6 @@
 ## About sixel encoding:
 
-- https://en.wikipedia.org/wiki/Sixelkipedia.org/wiki/Sixel
+- https://en.wikipedia.org/wiki/Sixel
 - https://www.youtube.com/watch?v=0SasrQ7pnbA
 - https://qiita.com/arakiken/items/4a216af6547d2574d283
 
